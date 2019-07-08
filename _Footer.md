@@ -1,2 +1,1 @@
----
-Наш сайт: [здесь будет ссылка]
+Скачать игру: [Releases](https://github.com/lazyfox-studio/space-battle/releases) | Наш сайт: [здесь будет ссылка]
