@@ -1,1 +1,1 @@
-Welcome to the space-battle wiki!
+Краткая документация по игровому движку.
