@@ -1,0 +1,18 @@
+Зависимости, используемые в проекте, можно скачать одним архивом [здесь](https://yadi.sk/d/E5wB-m-TsBcUCw). 
+Для того чтобы выполнялась сборка проекта, в настройках (платформа x64) должны быть добавлены следующие значения:
+
+* **C/C++ - Общие - Дополнительные каталоги включаемых файлов:** <br>
+`<dependencies>/SFML-2.5.1-x64/include;<dependencies>/Lua-5.3.5-x64/include;`
+* **Компоновщик - Общие - Дополнительные каталоги библиотек:**<br>
+`<dependencies>/SFML-2.5.1-x64/lib;<dependencies>/Lua-5.3.5-x64;`
+
+
+В конфигурации проекта уже заданы следующие настройки:
+
+* **Дополнительные определения компоновщика:** <br>
+`SFML_STATIC;`
+* **Дополнительные зависимости компоновщика:**
+    * Debug: <br>
+`lua53.lib;opengl32.lib;freetype.lib;winmm.lib;gdi32.lib;sfml-system-s-d.lib;sfml-window-s-d.lib;sfml-graphics-s-d.lib;openal32.lib;flac.lib;vorbisenc.lib;vorbisfile.lib;vorbis.lib;ogg.lib;sfml-audio-s-d.lib;`
+    * Release: <br>
+`lua53.lib;opengl32.lib;freetype.lib;winmm.lib;gdi32.lib;sfml-system-s.lib;sfml-window-s.lib;sfml-graphics-s.lib;openal32.lib;flac.lib;vorbisenc.lib;vorbisfile.lib;vorbis.lib;ogg.lib;sfml-audio-s.lib;`
