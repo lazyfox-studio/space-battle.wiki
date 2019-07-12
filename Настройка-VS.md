@@ -4,7 +4,7 @@
 * **C/C++ - Общие - Дополнительные каталоги включаемых файлов:** <br>
 `<path-to-LFDependencies>/SFML-2.5.1-x64/include;<path-to-LFDependencies>/Lua-5.3.5-x64/include;`
 * **Компоновщик - Общие - Дополнительные каталоги библиотек:**<br>
-`<dependencies>/SFML-2.5.1-x64/lib;<dependencies>/Lua-5.3.5-x64;`
+`<path-to-LFDependencies>/SFML-2.5.1-x64/lib;<dependencies>/Lua-5.3.5-x64;`
 
 <br>
 В конфигурации проекта уже заданы следующие настройки:
@@ -18,4 +18,4 @@
 `lua53.lib;opengl32.lib;freetype.lib;winmm.lib;gdi32.lib;sfml-system-s.lib;sfml-window-s.lib;sfml-graphics-s.lib;openal32.lib;flac.lib;vorbisenc.lib;vorbisfile.lib;vorbis.lib;ogg.lib;sfml-audio-s.lib;`
 
 <br>
-_Примечание._ Если IntelliSense не обнаруживает файлы SFML и Lua, то пути к каталогам дополнительно можно указать в параметре **Каталоги VC++ - Каталоги исходного кода**.
+<i>Примечание.</i> Если IntelliSense не обнаруживает файлы SFML и Lua, то пути к каталогам дополнительно можно указать в параметре **Каталоги VC++ - Каталоги исходного кода**.
