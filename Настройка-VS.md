@@ -18,4 +18,4 @@
 `lua53.lib;opengl32.lib;freetype.lib;winmm.lib;gdi32.lib;sfml-system-s.lib;sfml-window-s.lib;sfml-graphics-s.lib;openal32.lib;flac.lib;vorbisenc.lib;vorbisfile.lib;vorbis.lib;ogg.lib;sfml-audio-s.lib;`
 
 <br>
-<i>Примечание.</i> Если IntelliSense не обнаруживает файлы SFML и Lua, то пути к каталогам дополнительно можно указать в параметре **Каталоги VC++ - Каталоги исходного кода**.
+<i>Примечание.</i> Если IntelliSense не обнаруживает файлы SFML и Lua, то пути к каталогам дополнительно можно указать в параметре <b>Каталоги VC++ - Каталоги исходного кода</b>.
